@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtualenv / venv
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App state
+progress.json
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log

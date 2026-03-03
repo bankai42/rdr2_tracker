@@ -1,0 +1,8 @@
+[
+  {"id": "plants", "title": "Растения и травы", "data_file": "data/plants.json"},
+  {"id": "cards", "title": "Карточки сигарет (144)", "data_file": "data/cards.json"},
+  {"id": "bones", "title": "Кости динозавров (30)", "data_file": "data/bones.json"},
+  {"id": "dreamcatchers", "title": "Ловцы снов (20)", "data_file": "data/dreamcatchers.json"},
+  {"id": "rock_carvings", "title": "Наскальные рисунки (10)", "data_file": "data/rock_carvings.json"},
+  {"id": "horses", "title": "Лошади", "data_file": "data/horses.json"}
+]

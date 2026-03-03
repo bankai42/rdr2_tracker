@@ -1,0 +1,57 @@
+{
+  "categories": {
+    "Травы и шалфеи": [
+      {"en": "Yarrow", "ru": "Тысячелистник"},
+      {"en": "Oleander Sage", "ru": "Олеандр"},
+      {"en": "Hummingbird Sage", "ru": "Шалфей покрывальцевый"},
+      {"en": "Desert Sage", "ru": "Пустынный шалфей"},
+      {"en": "Red Sage", "ru": "Красный шалфей"},
+      {"en": "Wild Mint", "ru": "Дикая мята"},
+      {"en": "Oregano", "ru": "Душица"},
+      {"en": "Creeping Thyme", "ru": "Тимьян ползучий"},
+      {"en": "English Mace", "ru": "Дягиль лекарственный"},
+      {"en": "Indian Tobacco", "ru": "Индейский табак"}
+    ],
+    "Ягоды": [
+      {"en": "Blackberry", "ru": "Ежевика"},
+      {"en": "Red Raspberry", "ru": "Малина"},
+      {"en": "Wintergreen Berry", "ru": "Гаультерия"},
+      {"en": "Golden Currant", "ru": "Смородина золотистая"},
+      {"en": "Evergreen Huckleberry", "ru": "Черника овальнолистная"},
+      {"en": "Black Currant", "ru": "Чёрная смородина"}
+    ],
+    "Грибы": [
+      {"en": "Parasol Mushroom", "ru": "Гриб-зонтик"},
+      {"en": "Bay Bolete", "ru": "Польский гриб"},
+      {"en": "Chanterelles", "ru": "Лисички"},
+      {"en": "Ram's Head", "ru": "Гриб-баран"}
+    ],
+    "Корни и прочее": [
+      {"en": "Burdock Root", "ru": "Корень лопуха"},
+      {"en": "Common Bulrush", "ru": "Камыш обыкновенный"},
+      {"en": "American Ginseng", "ru": "Американский женьшень"},
+      {"en": "Alaskan Ginseng", "ru": "Аляскинский женьшень"},
+      {"en": "Wild Carrot", "ru": "Дикая морковь"},
+      {"en": "Milkweed", "ru": "Молочай"},
+      {"en": "Violet Snowdrop", "ru": "Фиолетовый подснежник"},
+      {"en": "Wild Feverfew", "ru": "Дикий пиретрум"},
+      {"en": "Prairie Poppy", "ru": "Пустынный мак"},
+      {"en": "Vanilla Flower", "ru": "Цветок ванили"}
+    ],
+    "Орхидеи": [
+      {"en": "Dragon's Mouth Orchid", "ru": "Орхидея «Пасть дракона»"},
+      {"en": "Night Scented Orchid", "ru": "Орхидея «Аромат ночи»"},
+      {"en": "Rat Tail Orchid", "ru": "Орхидея «Крысиный хвост»"},
+      {"en": "Cigar Orchid", "ru": "Орхидея-сигара"},
+      {"en": "Clamshell Orchid", "ru": "Орхидея-ракушка"},
+      {"en": "Acuna's Star Orchid", "ru": "Орхидея «Звезда Акуньи»"},
+      {"en": "Lady of the Night Orchid", "ru": "Орхидея «Леди ночи»"},
+      {"en": "Spider Orchid", "ru": "Паучья орхидея"},
+      {"en": "Sparrow's Egg Orchid", "ru": "Орхидея «Воробьиный башмачок»"},
+      {"en": "Queen's Orchid", "ru": "Орхидея «Голубая леди»"},
+      {"en": "Moccasin Flower Orchid", "ru": "Орхидея «Жёлтый башмачок»"},
+      {"en": "Ghost Orchid", "ru": "Орхидея-призрак"},
+      {"en": "Lady Slipper Orchid", "ru": "Орхидея «Венерин башмачок»"}
+    ]
+  }
+}
